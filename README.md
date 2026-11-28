@@ -11,7 +11,7 @@
   <a href="https://www.hisantosh.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-hisantosh.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://linkedin.com/in/santosh-gautam-20b13b204" target="_blank">
+  <a href="https://www.linkedin.com/in/santoshg-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.hisantosh.com/blog" target="_blank">
@@ -219,8 +219,7 @@ Comprehensive bilingual JavaScript mastery repository written in Hinglish, cover
 
 `JavaScript` `ES2026` `Open Source`
 
-🔗 **[GitHub Repo](https://github.com/Santosh-gautam)**  
-📖 **[Verbs Reference](https://www.hisantosh.com/blog/english-verbs-list)**
+🔗 **[GitHub Repo](https://github.com/Santosh-gautam)**
 
 </td>
 
@@ -235,8 +234,7 @@ Python and Playwright automation tool for headless browser asset extraction, dyn
 
 `Python` `Playwright` `Automation`
 
-🔗 **[Project Breakdown](https://www.hisantosh.com/project/web-scrape-data-tool)**  
-📦 **[Source Code](https://github.com/Santosh-gautam/python-playwright-web-scraping-tool-website-cloner)**
+🔗 **[Project Breakdown](https://www.hisantosh.com/project/web-scrape-data-tool)**
 
 </td>
 
@@ -385,7 +383,7 @@ Write predictable, documented, and maintainable code over clever complexity.
 
 Have a project idea, SaaS build, API integration, or consulting opportunity?
 
-👉 **[Schedule a Conversation / Contact Me →](https://www.hisantosh.com/contact)**
+👉 **[Hire Freelance Developer →](https://www.hisantosh.com/freelance-developer)** &nbsp;·&nbsp; **[Schedule a Conversation / Contact Me →](https://www.hisantosh.com/contact)**
 
 </td>
 </tr>
@@ -416,6 +414,6 @@ Have a project idea, SaaS build, API integration, or consulting opportunity?
 ·
 **[Resume](https://www.hisantosh.com/resume)**
 ·
-**[LinkedIn](https://linkedin.com/in/santosh-gautam-20b13b204)**
+**[LinkedIn](https://www.linkedin.com/in/santoshg-dev/)**
 
 </div>
